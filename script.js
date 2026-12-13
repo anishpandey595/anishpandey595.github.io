@@ -20,10 +20,10 @@
     },
     "slm-finetune": {
       title: "UPI & Hinglish SLM Fine-Tuning (Qwen2.5-3B QLoRA)",
-      flow: "Synthetic PII-Free Generator (1,200 Train / 200 Hard Eval)\n  -> Kaggle T4 Unsloth 4-bit QLoRA (r=16, lora_alpha=16)\n  -> LoRA + q4_k_m GGUF Export -> Evaluator & Benchmark Harness",
+      flow: "Synthetic PII-Free Generator (1,200 Train / 200 Hard Eval)\n  -> T4 Unsloth 4-bit QLoRA (r=16, lora_alpha=16)\n  -> HF: anish595/expenseflow-qwen2.5-3b-upi-hinglish (1.93 GB q4_k_m GGUF + LoRA)",
       highlights: [
-        "Strict Pydantic v2 schema & deterministic JSON repairer for Indian UPI/Bank SMS + Hinglish.",
-        "0 train/eval overlap and 0 PII/secret hits enforced across all 1,400 synthetic records.",
+        "Real eval (n=200): 100.0% JSON validity, 78.0% Exact Match (+61.5 pp vs 16.5% Regex), 97.0% Amount Accuracy, 85.83% Merchant F1, 79.54% Category F1.",
+        "Published LoRA (120 MB), q4_k_m GGUF (1.93 GB), and Ollama Modelfile on HuggingFace.",
         "155 automated pytest cases covering schema repair, dataset leakage, evaluator & notebook AST."
       ]
     },
