@@ -133,40 +133,17 @@ button {
   flex-shrink: 0;
 }
 
-.monogram {
-  display: inline-grid;
-  place-items: center;
-  width: 34px;
-  height: 34px;
-  border: 1px solid var(--accent);
-  border-radius: var(--radius-sm);
+.brand-wordmark {
   font-family: var(--font-serif);
-  font-size: 13.5px;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  color: var(--accent);
-}
-
-.brand-meta {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.15;
-}
-
-.brand-text {
-  font-family: var(--font-mono);
-  font-size: 12px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: -0.01em;
   color: var(--ink);
+  transition: color var(--dur-fast) var(--ease);
 }
 
-.ist-clock {
-  font-family: var(--font-mono);
-  font-size: 10.5px;
-  letter-spacing: 0.06em;
-  color: var(--ink-muted);
-  font-variant-numeric: tabular-nums;
+.brand-mark:hover .brand-wordmark {
+  color: var(--accent);
 }
 
 .site-nav {
@@ -261,10 +238,10 @@ button {
   color: var(--ink);
 }
 
-/* Hero */
+/* Hero — tightened bottom rhythm so Selected Works pulls cleanly into view */
 .hero {
   position: relative;
-  padding: 60px 0 48px;
+  padding: 52px 0 36px;
   border-bottom: 1px solid var(--line);
 }
 
@@ -343,7 +320,7 @@ button {
   flex-wrap: wrap;
   align-items: center;
   gap: 12px;
-  margin-bottom: 42px;
+  margin-bottom: 32px;
 }
 
 /* Telemetry Strip */
@@ -408,7 +385,7 @@ button {
 
 /* Bands */
 .band {
-  padding: 72px 0;
+  padding: 56px 0;
   border-bottom: 1px solid var(--line);
 }
 
@@ -571,7 +548,6 @@ button {
 
 @media (max-width: 760px) {
   .site-nav,
-  .ist-clock,
   .header-actions .cmd-hint {
     display: none;
   }
@@ -617,8 +593,8 @@ button {
   .telemetry-cell:last-child {
     border-bottom: 0;
   }
-  .brand-text {
-    font-size: 11px;
+  .brand-wordmark {
+    font-size: 16.5px;
   }
 }
 

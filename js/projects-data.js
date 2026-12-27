@@ -6,7 +6,6 @@
 window.PORTFOLIO_DATA = {
   owner: {
     name: "Anish Kumar Pandey",
-    monogram: "AKP",
     role: "AI Systems & Automation Engineer — Python, FastAPI & Flutter",
     email: "anishpandey595@gmail.com",
     github: "https://github.com/anishpandey595",
@@ -15,16 +14,8 @@ window.PORTFOLIO_DATA = {
     askjimmy: "https://askjimmy.me",
     expenseflow: "https://expenseflow.askjimmy.me",
     ragLive: "https://hybrid-abstention-rag.onrender.com",
-    location: "New Delhi, India",
-    status: "Open to AI/ML & Python/Backend Internships · 2027 Grad"
+    status: "Open to Remote AI & Python Engineering Roles"
   },
-
-  metrics: [
-    { label: "AUTOMATED TESTS", value: "2,190+", sub: "Flutter · Kotlin · pytest" },
-    { label: "LIVE DEPLOYMENTS", value: "4", sub: "Web · Render · HF · Pages" },
-    { label: "SHIPPED SYSTEMS", value: "8", sub: "4 Flagships · 4 Workshop" },
-    { label: "SECRET / PII LEAKS", value: "0", sub: "Audit-gated & BYOK" }
-  ],
 
   projects: [
     {
@@ -143,7 +134,7 @@ window.PORTFOLIO_DATA = {
       subtitle: "Voice-First Hinglish Personal Finance + Qwen2.5-3B QLoRA",
       status: "Private Beta · SLM Open",
       kpi: "78.0% Exact (+61.5 pp) · 97.0% Amount",
-      hook: "Parses Indian bank/UPI notifications locally in Kotlin and logs casual Hinglish voice entries ('metro 200 aur chai 20') with an editable preview. Mobile app stays in private beta; the 1.93 GB Qwen2.5-3B GGUF model is open on Hugging Face.",
+      hook: "Parses bank/UPI notifications locally in Kotlin and logs casual Hinglish voice entries ('metro 200 aur chai 20') with an editable preview. Mobile app stays in private beta; the 1.93 GB Qwen2.5-3B GGUF model is open on Hugging Face.",
       stack: ["Flutter", "Kotlin", "Qwen2.5-3B QLoRA", "GGUF q4_k_m", "Pydantic v2", "Cloudflare Workers", "Firebase"],
       heroImage: "assets/media/expenseflow/expenseflow-showcase-trio.png",
       heroAlt: "ExpenseFlow AI mobile interface showcase trio",
@@ -159,7 +150,7 @@ window.PORTFOLIO_DATA = {
         { src: "assets/media/expenseflow/expenseflow-voice-input.png", caption: "Natural Hinglish voice expense capture screen" },
         { src: "assets/media/expenseflow/expenseflow-editable-preview.png", caption: "Editable structured preview before anything touches your ledger" },
         { src: "assets/media/expenseflow/expenseflow-cycle-dashboard.png", caption: "Salary-cycle budget dashboard with calm visual pacing" },
-        { src: "assets/media/expenseflow/expenseflow-category-split.png", caption: "Category breakdown across everyday Indian spending" },
+        { src: "assets/media/expenseflow/expenseflow-category-split.png", caption: "Category breakdown across everyday spending" },
         { src: "assets/media/expenseflow/expenseflow-velocity-feed.png", caption: "Recent spending velocity and transaction ledger feed" },
         { src: "assets/media/expenseflow/benchmark_comparison.png", caption: "Held-out eval (n=200): Regex baseline vs fine-tuned Qwen2.5-3B QLoRA" }
       ],
@@ -353,7 +344,7 @@ window.PORTFOLIO_DATA = {
         { label: "Releases", url: "https://github.com/anishpandey595/quick-shot/releases" }
       ],
       dossier: {
-        problem: "Heavy screenshot suites keep background services running and eat RAM on 8 GB laptops when all you need is an instant full-screen capture.",
+        problem: "Heavy screenshot suites keep background services running and consume unnecessary memory on everyday consumer laptops when all you need is an instant full-screen capture.",
         architecture: "Single-file C# WinForms utility compiled with Windows' built-in .NET Framework 4 csc.exe into an ~32 KB executable supporting both 1-click taskbar capture and --tray single-instance Alt+Q hotkey mode.",
         capabilities: [
           "DPI-aware PNG saved as QuickShot_yyyyMMdd_HHmmss.png and copied to clipboard immediately.",
@@ -383,7 +374,7 @@ window.PORTFOLIO_DATA = {
         { label: "Releases", url: "https://github.com/anishpandey595/ram-guard/releases" }
       ],
       dossier: {
-        problem: "On an 8 GB laptop, idle game launchers and background updaters silently consume memory right when you're compiling or running local inference.",
+        problem: "On everyday consumer hardware, idle game launchers and background updaters silently consume memory right when you're compiling or running local inference.",
         architecture: "Local Python + Tkinter desktop watchdog with Win32 tray integration, saving preferences in config.json (plus git-ignored config.local.json overrides) with --minimized startup support.",
         capabilities: [
           "3-mode setup wizard: Minimal / Safe (82% threshold), AI & Dev (75%, protects editors/browsers/AI runtimes), or Fully Custom.",

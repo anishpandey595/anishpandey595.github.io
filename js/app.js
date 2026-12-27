@@ -1,6 +1,6 @@
 /* ==========================================================================
    Portfolio App — Draft 2 (Deep Hash Dossiers · Lightbox · Voice Chapters
-   · Theme-Synced SVGs · Scroll-Spy · IST Clock · Command Palette)
+   · Theme-Synced SVGs · Scroll-Spy · Command Palette)
    ========================================================================== */
 
 (() => {
@@ -16,7 +16,7 @@
      ------------------------------------------------------------------------ */
   const getInitialTheme = () => {
     try {
-      const saved = localStorage.getItem("akp-theme");
+      const saved = localStorage.getItem("theme-pref");
       if (saved === "light" || saved === "dark") return saved;
     } catch {}
     return window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
@@ -33,7 +33,7 @@
 
   const applyTheme = (theme) => {
     root.setAttribute("data-theme", theme);
-    try { localStorage.setItem("akp-theme", theme); } catch {}
+    try { localStorage.setItem("theme-pref", theme); } catch {}
     const btn = document.getElementById("themeToggle");
     if (btn) {
       btn.textContent = theme === "dark" ? "Light" : "Dark";
@@ -48,27 +48,6 @@
 
   applyTheme(getInitialTheme());
   document.getElementById("themeToggle")?.addEventListener("click", toggleTheme);
-
-  /* ------------------------------------------------------------------------
-     Live New Delhi (IST) Clock
-     ------------------------------------------------------------------------ */
-  const clockEl = document.getElementById("istClock");
-  const updateClock = () => {
-    if (!clockEl) return;
-    try {
-      const fmt = new Intl.DateTimeFormat("en-IN", {
-        timeZone: "Asia/Kolkata",
-        hour: "2-digit",
-        minute: "2-digit",
-        hour12: false
-      });
-      clockEl.textContent = `DEL · ${fmt.format(new Date())} IST`;
-    } catch {
-      clockEl.textContent = "DEL · IST";
-    }
-  };
-  updateClock();
-  setInterval(updateClock, 30000);
 
   /* ------------------------------------------------------------------------
      Toast + 1-Click Copy Email
@@ -148,17 +127,6 @@
   /* ------------------------------------------------------------------------
      Render Homepage Sections
      ------------------------------------------------------------------------ */
-  const telemetryEl = document.getElementById("telemetryStrip");
-  if (telemetryEl) {
-    telemetryEl.innerHTML = DATA.metrics.map((m) => `
-      <div class="telemetry-cell">
-        <span class="telemetry-label">${esc(m.label)}</span>
-        <strong class="telemetry-value">${esc(m.value)}</strong>
-        <span class="telemetry-sub">${esc(m.sub)}</span>
-      </div>
-    `).join("");
-  }
-
   const flagshipsEl = document.getElementById("flagshipGrid");
   const flagships = DATA.projects.filter((p) => p.group === "flagship");
   if (flagshipsEl) {

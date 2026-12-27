@@ -27,7 +27,7 @@
       const navItems = [
         { title: "Go to Selected Works", sub: "Flagship AI systems", kind: "Section", keywords: "work flagship projects home", run: () => api.jumpToSection("work") },
         { title: "Go to Workshop Ledger", sub: "Agents, automation & utilities", kind: "Section", keywords: "workshop ledger tools cli", run: () => api.jumpToSection("workshop") },
-        { title: "Go to About & Now", sub: "University of Delhi · Active focus", kind: "Section", keywords: "about bio education now focus", run: () => api.jumpToSection("about") },
+        { title: "Go to Approach & Active Focus", sub: "Engineering principles · Current work", kind: "Section", keywords: "about approach focus active work", run: () => api.jumpToSection("about") },
         { title: "Toggle Dark / Light Theme", sub: "Switch Obsidian Dark & Warm Paper Light", kind: "Action", keywords: "theme dark light obsidian paper mode", run: () => api.toggleTheme() },
         { title: "Copy Email Address", sub: D.owner.email, kind: "Action", keywords: "email contact copy mail", run: () => api.copyEmail() },
         { title: "Open GitHub Profile", sub: "github.com/anishpandey595", kind: "Link", keywords: "github code source repos", run: () => window.open(D.owner.github, "_blank", "noopener,noreferrer") },
