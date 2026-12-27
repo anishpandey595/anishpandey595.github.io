@@ -1,299 +1,265 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Anish Kumar Pandey — AI Systems, Agents & Full-Stack Engineering</title>
-  <meta name="description" content="Portfolio of Anish Kumar Pandey — B.Sc. (Hons) CS @ University of Delhi. Building deterministic-first AI systems, LangGraph + MCP agents, Hybrid Abstention RAG, QLoRA SLMs, and Flutter/FastAPI automation." />
+  <title>Anish Kumar Pandey — AI Systems &amp; Automation Engineer</title>
+  <meta name="description" content="Portfolio of Anish Kumar Pandey — AI Systems & Automation Engineer (Python, FastAPI, Flutter). AskJimmy, Mia Desktop, ExpenseFlow AI & Edge SLM, and Hybrid Abstention RAG." />
+  <meta name="author" content="Anish Kumar Pandey" />
+  <meta name="theme-color" content="#0D1015" />
   <link rel="canonical" href="https://anish.askjimmy.me/" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://anish.askjimmy.me/" />
-  <meta property="og:title" content="Anish Kumar Pandey — AI Systems, Agents & Full-Stack Engineering" />
-  <meta property="og:description" content="Deterministic-first AI systems, LangGraph + MCP agents, Hybrid Abstention RAG, QLoRA SLMs, and Flutter/FastAPI automation." />
-  <link rel="stylesheet" href="./styles.css" />
+  <meta property="og:title" content="Anish Kumar Pandey — AI Systems & Automation Engineer" />
+  <meta property="og:description" content="Living Classic Monograph portfolio: AskJimmy, Mia Desktop (Bilingual Voice), ExpenseFlow AI & Edge SLM (Qwen2.5-3B QLoRA), and Hybrid Abstention RAG." />
+  <meta property="og:image" content="https://anish.askjimmy.me/assets/og-portfolio.png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Anish Kumar Pandey — AI Systems & Automation Engineer" />
+  <meta name="twitter:description" content="Deterministic code first. Local-first voice companions, abstention-aware RAG, QLoRA edge models, and full-stack tools built on 8 GB RAM." />
+  <meta name="twitter:image" content="https://anish.askjimmy.me/assets/og-portfolio.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Anish Kumar Pandey",
+    "url": "https://anish.askjimmy.me/",
+    "jobTitle": "AI Systems & Automation Engineer",
+    "email": "mailto:anishpandey595@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "New Delhi",
+      "addressCountry": "IN"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Keshav Mahavidyalaya, University of Delhi"
+    },
+    "sameAs": [
+      "https://github.com/anishpandey595",
+      "https://www.linkedin.com/in/anishpandey04",
+      "https://huggingface.co/anish595/expenseflow-qwen2.5-3b-upi-hinglish"
+    ]
+  }
+  </script>
+  <script>
+    (() => {
+      try {
+        const s = localStorage.getItem("akp-theme");
+        const t = (s === "light" || s === "dark") ? s : (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+        document.documentElement.setAttribute("data-theme", t);
+      } catch {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/layout.css" />
+  <link rel="stylesheet" href="./css/components.css" />
 </head>
 <body>
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <a href="#top" class="brand">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span>anish@dev:~</span>
+  <a href="#work" class="skip-link">Skip to Selected Works</a>
+  <div class="progress-rail" aria-hidden="true">
+    <div id="progressBar" class="progress-bar"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark" aria-label="Anish Kumar Pandey home">
+        <span class="monogram">AKP</span>
+        <span class="brand-meta">
+          <span class="brand-text">Anish Pandey</span>
+          <span id="istClock" class="ist-clock">DEL · IST</span>
+        </span>
       </a>
-      <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="#metrics">Metrics</a>
-        <a href="#projects">Projects</a>
-        <a href="#stack">Stack &amp; Timeline</a>
-        <a href="https://github.com/anishpandey595" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="#work">Work</a>
+        <a href="#workshop">Workshop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
       </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn cmd-hint" data-open-palette aria-label="Open command palette">
+          <span>Search</span>
+          <span class="kbd">Ctrl K</span>
+        </button>
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle color theme">Light</button>
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileDrawer">Menu</button>
+      </div>
     </div>
   </header>
 
-  <main id="top" class="container">
-    <!-- (A) Hero Section -->
-    <section class="hero">
-      <div class="status-pill">
-        <span class="pulse" aria-hidden="true"></span>
-        <span>Open to AI/ML &amp; Python/Backend Internships · 2027 Grad · New Delhi, India</span>
-      </div>
-      <h1>Anish Kumar Pandey</h1>
-      <p class="hero-subtitle">
-        Deterministic code first — cloud AI only when it earns its latency. Building production
-        <strong>Agentic Systems (LangGraph + MCP)</strong>, <strong>Abstention-Aware RAG</strong>,
-        <strong>QLoRA Fine-Tuned SLMs</strong>, and <strong>Full-Stack Automation</strong>.
-      </p>
-      <div class="cta-row">
-        <a href="#projects" class="btn btn-primary">View Live Demos</a>
-        <a href="https://github.com/anishpandey595" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
-        <a href="https://www.linkedin.com/in/anishpandey04" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
-        <button type="button" id="copyEmailBtn" class="btn btn-outline" data-email="anishpandey595@gmail.com">
-          Copy Contact (anishpandey595@gmail.com)
-        </button>
-      </div>
-    </section>
+  <div id="mobileDrawer" class="mobile-drawer" hidden>
+    <nav class="mobile-drawer-nav" aria-label="Mobile Navigation">
+      <a href="#work">Selected Works <span>01</span></a>
+      <a href="#workshop">Workshop Ledger <span>02</span></a>
+      <a href="#about">About &amp; Focus <span>03</span></a>
+      <a href="#contact">Contact <span>04</span></a>
+      <button type="button" class="btn" data-open-palette style="margin-top:12px;">Search Projects &amp; Links</button>
+    </nav>
+  </div>
 
-    <!-- (B) Verified Engineering Metrics Strip -->
-    <section id="metrics" class="metrics-grid" aria-label="Verified Engineering Metrics">
-      <article class="metric-card">
-        <span class="metric-label">AUTOMATED TESTS</span>
-        <strong class="metric-value">2,190+</strong>
-        <span class="metric-sub">Flutter · Kotlin · pytest</span>
-      </article>
-      <article class="metric-card">
-        <span class="metric-label">LIVE PRODUCTION APPS / APIS</span>
-        <strong class="metric-value">4</strong>
-        <span class="metric-sub">Render · Firebase · GitHub Pages</span>
-      </article>
-      <article class="metric-card">
-        <span class="metric-label">SHIPPED SYSTEMS</span>
-        <strong class="metric-value">13</strong>
-        <span class="metric-sub">AI · RAG · QLoRA · Mobile · CLI</span>
-      </article>
-      <article class="metric-card">
-        <span class="metric-label">SECRET / PII LEAKS</span>
-        <strong class="metric-value">0</strong>
-        <span class="metric-sub">Audit-gated &amp; open-core</span>
-      </article>
-    </section>
-
-    <!-- (C) Filterable Project Showcase Grid -->
-    <section id="projects" class="section">
-      <div class="section-head">
-        <div>
-          <h2>Shipped Systems &amp; Live Demos</h2>
-          <p class="section-sub">Filter by domain or inspect architecture diagrams &amp; verified benchmarks.</p>
+  <!-- Main Portfolio Landing -->
+  <main id="portfolioView" class="portfolio-view">
+    <section id="top" class="hero">
+      <div class="container hero-frame">
+        <div class="hero-meta-row">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to AI/ML &amp; Python/Backend Internships · 2027 Grad · New Delhi</span>
+          </div>
+          <span class="hero-index-tag">Living Monograph · Ed. 2026</span>
         </div>
-        <div class="filter-bar" role="tablist" aria-label="Project Categories">
-          <button type="button" class="filter-btn active" data-filter="all">All</button>
-          <button type="button" class="filter-btn" data-filter="ai-agents">AI &amp; Agents</button>
-          <button type="button" class="filter-btn" data-filter="finetuning-rag">Fine-Tuning &amp; RAG</button>
-          <button type="button" class="filter-btn" data-filter="fullstack-mobile">Full-Stack &amp; Mobile</button>
-          <button type="button" class="filter-btn" data-filter="systems-tools">Systems Tools</button>
+        <p class="hero-kicker">AI Systems &amp; Automation Engineer · Python, FastAPI &amp; Flutter</p>
+        <h1 class="hero-title">Anish Kumar Pandey</h1>
+        <p class="hero-lead">
+          Deterministic code first—cloud AI only when it earns its latency. Building local-first voice companions,
+          abstention-aware RAG engines, QLoRA edge models, and calm full-stack tools tuned for real 8 GB RAM hardware.
+        </p>
+        <div class="hero-ctas">
+          <a href="#work" class="btn btn-primary">Explore Selected Works &darr;</a>
+          <button type="button" class="btn" data-copy-email>Copy Email</button>
+          <a href="https://github.com/anishpandey595" target="_blank" rel="noopener noreferrer" class="btn">GitHub &nearr;</a>
         </div>
-      </div>
 
-      <div id="projectGrid" class="project-grid">
-        <!-- 1. Hybrid Abstention RAG API -->
-        <article class="project-card" data-category="finetuning-rag ai-agents" data-project-id="hybrid-rag">
-          <div class="card-top">
-            <span class="badge badge-live">Live Render API</span>
-            <span class="kpi-chip">0.0% Hallucination · 162 pytest</span>
-          </div>
-          <h3>Hybrid Abstention RAG API</h3>
-          <p>Production Dockerized FastAPI Hybrid RAG combining BM25, FAISS/NumPy vector search, Reciprocal Rank Fusion (RRF), and a Two-Layer Abstention Gate.</p>
-          <div class="tags">
-            <span>FastAPI</span><span>FAISS</span><span>BM25</span><span>Docker CI</span>
-          </div>
-          <div class="card-actions">
-            <a href="https://hybrid-abstention-rag.onrender.com" target="_blank" rel="noopener noreferrer" class="link-btn">Live API</a>
-            <a href="https://hybrid-abstention-rag.onrender.com/docs" target="_blank" rel="noopener noreferrer" class="link-btn">Swagger /docs</a>
-            <a href="https://github.com/anishpandey595/hybrid-abstention-rag" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub</a>
-            <button type="button" class="link-btn btn-arch" data-arch="hybrid-rag">Architecture</button>
-          </div>
-        </article>
-
-        <!-- 2. LangGraph + Custom MCP Career Agent -->
-        <article class="project-card" data-category="ai-agents" data-project-id="langgraph-mcp">
-          <div class="card-top">
-            <span class="badge badge-ci">Docker CI Green</span>
-            <span class="kpi-chip">5 MCP Tools · 159 pytest</span>
-          </div>
-          <h3>LangGraph + Custom MCP Career Agent</h3>
-          <p>Custom Python MCP JSON-RPC 2.0 tool server paired with a stateful LangGraph <code>StateGraph</code> featuring confidence routing, bounded retries, and HITL interrupts.</p>
-          <div class="tags">
-            <span>LangGraph</span><span>MCP JSON-RPC</span><span>FastAPI</span><span>Docker</span>
-          </div>
-          <div class="card-actions">
-            <a href="https://github.com/anishpandey595/langgraph-mcp-career-agent" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub</a>
-            <button type="button" class="link-btn btn-arch" data-arch="langgraph-mcp">Architecture</button>
-          </div>
-        </article>
-
-        <!-- 3. UPI & Hinglish SLM Fine-Tuning -->
-        <article class="project-card" data-category="finetuning-rag" data-project-id="slm-finetune">
-          <div class="card-top">
-            <span class="badge badge-ml">HF Live · QLoRA + GGUF</span>
-            <span class="kpi-chip">78.0% Exact (+61.5 pp) · 97.0% Amount · 155 pytest</span>
-          </div>
-          <h3>UPI &amp; Hinglish SLM Fine-Tuning (Qwen2.5-3B)</h3>
-          <p>PII-free Indian Bank/UPI SMS &amp; Hinglish voice dataset (1,200/200), Pydantic v2 JSON repairer, 4-bit Unsloth QLoRA + 1.93 GB <code>q4_k_m</code> GGUF &amp; Ollama <code>Modelfile</code> on HuggingFace (85.83% Merchant F1, 100% JSON validity).</p>
-          <div class="tags">
-            <span>Unsloth QLoRA</span><span>Qwen2.5-3B</span><span>GGUF</span><span>Pydantic v2</span>
-          </div>
-          <div class="card-actions">
-            <a href="https://huggingface.co/anish595/expenseflow-qwen2.5-3b-upi-hinglish" target="_blank" rel="noopener noreferrer" class="link-btn">HuggingFace Model</a>
-            <a href="https://github.com/anishpandey595/expenseflow-slm-finetune" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub</a>
-            <button type="button" class="link-btn btn-arch" data-arch="slm-finetune">Architecture</button>
-          </div>
-        </article>
-
-        <!-- 4. ExpenseFlow AI v2.3 (Open-Core) -->
-        <article class="project-card" data-category="fullstack-mobile" data-project-id="expenseflow">
-          <div class="card-top">
-            <span class="badge badge-live">Live Web App</span>
-            <span class="kpi-chip">969 Flutter + 180 Kotlin Tests</span>
-          </div>
-          <h3>ExpenseFlow AI v2.3 (Open-Core)</h3>
-          <p>Offline-first Flutter &amp; Android personal finance app with deterministic Kotlin <code>NotificationListenerService</code> SMS parser, 6h <code>WorkManager</code> watchdog, Hinglish voice logging, and zero-secret Drive sync. <em>Core app source stays proprietary/closed-source.</em></p>
-          <div class="tags">
-            <span>Flutter</span><span>Kotlin</span><span>Cloudflare Workers</span><span>Firebase</span>
-          </div>
-          <div class="card-actions">
-            <a href="https://expenseflow.askjimmy.me" target="_blank" rel="noopener noreferrer" class="link-btn">Live App</a>
-            <button type="button" class="link-btn btn-arch" data-arch="expenseflow">Architecture</button>
-          </div>
-        </article>
-
-        <!-- 5. AskJimmy + Kaggle T4 GPU Backend -->
-        <article class="project-card" data-category="fullstack-mobile ai-agents" data-project-id="askjimmy">
-          <div class="card-top">
-            <span class="badge badge-live">Live Web App</span>
-            <span class="kpi-chip">BYOK · Dual-T4 GPU</span>
-          </div>
-          <h3>AskJimmy + Kaggle T4 GPU Backend</h3>
-          <p>Bring-Your-Own-Key React 19/TypeScript web AI assistant backed by a Cloudflare Worker proxy and remote Kaggle T4 GPU inference with client-side secret stripping on Drive backups.</p>
-          <div class="tags">
-            <span>React 19</span><span>TypeScript</span><span>Cloudflare Workers</span><span>Kaggle T4</span>
-          </div>
-          <div class="card-actions">
-            <a href="https://askjimmy.me" target="_blank" rel="noopener noreferrer" class="link-btn">Live App</a>
-            <a href="https://github.com/anishpandey595/jimmy-website-chatbot" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub</a>
-            <button type="button" class="link-btn btn-arch" data-arch="askjimmy">Architecture</button>
-          </div>
-        </article>
-
-        <!-- 6. Career Autopilot Job Scraper -->
-        <article class="project-card" data-category="ai-agents fullstack-mobile" data-project-id="career-autopilot">
-          <div class="card-top">
-            <span class="badge badge-ci">8:00 AM Automated</span>
-            <span class="kpi-chip">578 pytest</span>
-          </div>
-          <h3>Career Autopilot Job Scraper</h3>
-          <p>Automated ATS/RSS job radar, Pydantic + Jinja2 + headless Edge 1-page ATS PDF engine, two-way Google Sheets/Drive sync, Gmail Apps Script classifier, and LinkedIn drafter.</p>
-          <div class="tags">
-            <span>Python</span><span>Pydantic</span><span>Apps Script</span><span>SQLite</span>
-          </div>
-          <div class="card-actions">
-            <a href="https://github.com/anishpandey595/career-autopilot-jobscraper" target="_blank" rel="noopener noreferrer" class="link-btn">GitHub</a>
-            <button type="button" class="link-btn btn-arch" data-arch="career-autopilot">Architecture</button>
-          </div>
-        </article>
-
-        <!-- 7. StreamClips AI Video Pipeline -->
-        <article class="project-card" data-category="systems-tools ai-agents" data-project-id="streamclips">
-          <div class="card-top">
-            <span class="badge badge-ml">CPU-Safe Media</span>
-            <span class="kpi-chip">libx264 · faster-whisper</span>
-          </div>
-          <h3>StreamClips AI Video Pipeline</h3>
-          <p>CPU-safe <code>libx264</code> long-form to 9:16 vertical clip pipeline combining local <code>faster-whisper</code> transcription, FFmpeg audio/scene scoring, Remotion, and HyperFrames.</p>
-          <div class="tags">
-            <span>FFmpeg</span><span>faster-whisper</span><span>Remotion</span><span>HyperFrames</span>
-          </div>
-          <div class="card-actions">
-            <button type="button" class="link-btn btn-arch" data-arch="streamclips">Architecture</button>
-          </div>
-        </article>
-
-        <!-- 8. Windows System Utilities -->
-        <article class="project-card" data-category="systems-tools" data-project-id="win-utils">
-          <div class="card-top">
-            <span class="badge badge-sys">Desktop Utilities</span>
-            <span class="kpi-chip">C# .NET 4 · Python · PS 5.1</span>
-          </div>
-          <h3>Windows Utilities (QuickShot, RAM Guard, C: Cleaner)</h3>
-          <p>Lightweight offline-first Windows utilities: <strong>QuickShot</strong> (Alt+Q tray screenshot), <strong>RAM Guard</strong> (Win32 tray memory watchdog), and <strong>C: Drive Cleaner</strong> (reversible quarantine).</p>
-          <div class="tags">
-            <span>C# .NET 4</span><span>Python</span><span>PowerShell 5.1</span><span>Win32</span>
-          </div>
-          <div class="card-actions">
-            <a href="https://github.com/anishpandey595/quick-shot" target="_blank" rel="noopener noreferrer" class="link-btn">QuickShot</a>
-            <a href="https://github.com/anishpandey595/ram-guard" target="_blank" rel="noopener noreferrer" class="link-btn">RAM Guard</a>
-            <button type="button" class="link-btn btn-arch" data-arch="win-utils">Architecture</button>
-          </div>
-        </article>
+        <div id="telemetryStrip" class="telemetry-strip reg-frame" aria-label="Verified engineering metrics"></div>
+        <div class="systems-map-wrap">
+          <img id="systemsFlowImg"
+               src="assets/svg/systems-flow-dark.svg"
+               data-src-dark="assets/svg/systems-flow-dark.svg"
+               data-src-light="assets/svg/systems-flow-light.svg"
+               alt="Local-First Systems Architecture Map" />
+        </div>
+        <span class="diagram-pan-hint">&larr; Swipe horizontally to pan systems map &rarr;</span>
       </div>
     </section>
 
-    <!-- (D) Technical Stack Matrix & Education/Leadership Timeline -->
-    <section id="stack" class="section two-col">
-      <div class="panel">
-        <h2>Technical Stack Matrix</h2>
-        <div class="stack-group">
-          <h3>Languages</h3>
-          <div class="tags"><span>Python</span><span>Dart</span><span>Kotlin</span><span>TypeScript</span><span>JavaScript</span><span>C#</span><span>SQL</span><span>PowerShell 5.1</span></div>
+    <section id="work" class="band">
+      <div class="container">
+        <div class="band-head">
+          <div>
+            <span class="section-index">01 · Selected Works</span>
+            <h2 class="section-title">Flagship AI Systems</h2>
+            <p class="section-desc">Deep case studies with playable demos, full screenshot galleries, dual-mode animated architecture diagrams, and honest tradeoffs.</p>
+          </div>
         </div>
-        <div class="stack-group">
-          <h3>AI, Agents &amp; Fine-Tuning</h3>
-          <div class="tags"><span>LangGraph</span><span>MCP JSON-RPC</span><span>Unsloth QLoRA</span><span>GGUF</span><span>FAISS</span><span>BM25</span><span>faster-whisper</span><span>Gemini / Groq</span></div>
-        </div>
-        <div class="stack-group">
-          <h3>Backend, Mobile &amp; Cloud</h3>
-          <div class="tags"><span>FastAPI</span><span>Flutter</span><span>Android Services</span><span>React 19</span><span>Docker</span><span>GitHub Actions CI</span><span>Cloudflare Workers</span><span>Firebase</span></div>
-        </div>
+        <div id="flagshipGrid" class="flagship-grid"></div>
       </div>
+    </section>
 
-      <div class="panel">
-        <h2>Education &amp; Leadership</h2>
-        <ul class="timeline">
-          <li>
-            <span class="time">2023 – 2027</span>
-            <strong>B.Sc. (Hons) Computer Science</strong>
-            <p>Keshav Mahavidyalaya, University of Delhi · New Delhi, India</p>
-          </li>
-          <li>
-            <span class="time">Jun 2025 – Jun 2026</span>
-            <strong>Former President — NAKSH Fashion Society</strong>
-            <p>Keshav Mahavidyalaya, University of Delhi · Led cross-functional event production &amp; team operations.</p>
-          </li>
-          <li>
-            <span class="time">Nov 2023 – Feb 2024</span>
-            <strong>Video Editor Intern — DU Buddy</strong>
-            <p>Produced high-retention short-form educational &amp; campus media workflows.</p>
-          </li>
-        </ul>
+    <section id="workshop" class="band">
+      <div class="container">
+        <div class="band-head">
+          <div>
+            <span class="section-index">02 · The Workshop Ledger</span>
+            <h2 class="section-title">Agents, Automation &amp; Utilities</h2>
+            <p class="section-desc">Focused deterministic tools and stateful workflows built to stay fast, auditable, and zero-bloat.</p>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter workshop tools">
+            <button type="button" class="filter-pill is-active" data-filter="all">All (4)</button>
+            <button type="button" class="filter-pill" data-filter="ai-agents">AI &amp; Agents (2)</button>
+            <button type="button" class="filter-pill" data-filter="desktop-cli">Desktop &amp; CLI (2)</button>
+          </div>
+        </div>
+        <div id="workshopLedger" class="ledger-list"></div>
+      </div>
+    </section>
+
+    <section id="about" class="band">
+      <div class="container">
+        <div class="band-head">
+          <div>
+            <span class="section-index">03 · Profile &amp; Active Focus</span>
+            <h2 class="section-title">Built on Real Hardware</h2>
+          </div>
+        </div>
+        <div class="about-grid">
+          <div class="panel prose">
+            <h3>Engineering Philosophy</h3>
+            <p>I study B.Sc. (Hons) Computer Science at Keshav Mahavidyalaya, University of Delhi (2023–2027), and build software on a Dell Inspiron with 8 GB RAM. That constraint forces clarity: deterministic rules before LLM calls, strict Pydantic schemas before prompts, and small local binaries over heavy frameworks.</p>
+            <p><strong>Now:</strong> Shipping open-weight edge extraction pipelines (Qwen2.5-3B QLoRA), refining Mia Desktop's bilingual voice and guarded Windows UIA workflow, and seeking AI/ML or Python/Backend internship opportunities.</p>
+          </div>
+          <div class="panel">
+            <h3>Education &amp; Leadership</h3>
+            <ul class="timeline-list">
+              <li class="timeline-item">
+                <span class="timeline-date">2023 – 2027</span>
+                <span class="timeline-role">B.Sc. (Hons) Computer Science</span>
+                <span class="timeline-org">Keshav Mahavidyalaya, University of Delhi</span>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-date">Jun 2025 – Jun 2026</span>
+                <span class="timeline-role">Former President — NAKSH Fashion Society</span>
+                <span class="timeline-org">Cross-functional event production &amp; team operations</span>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-date">Nov 2023 – Feb 2024</span>
+                <span class="timeline-role">Video Editor Intern — DU Buddy</span>
+                <span class="timeline-org">Short-form educational &amp; campus media workflows</span>
+              </li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
+  <!-- Hash-Routed Deep Case Study Dossier (#project/<slug>) -->
+  <section id="dossierView" class="dossier-view" hidden aria-live="polite"></section>
+
+  <footer id="contact" class="site-footer">
     <div class="container footer-inner">
-      <span>Anish Kumar Pandey · New Delhi, India</span>
-      <span>Zero trackers · Static HTML/CSS/JS · GitHub Pages</span>
+      <div>
+        <strong>Anish Kumar Pandey</strong> · New Delhi, India · Zero trackers · Pure static HTML/CSS/JS
+      </div>
+      <div class="card-links">
+        <button type="button" class="btn btn-ghost" data-copy-email>anishpandey595@gmail.com</button>
+        <a class="text-link" href="https://github.com/anishpandey595" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+        <a class="text-link" href="https://www.linkedin.com/in/anishpandey04" target="_blank" rel="noopener noreferrer">LinkedIn &nearr;</a>
+        <a class="text-link" href="https://huggingface.co/anish595/expenseflow-qwen2.5-3b-upi-hinglish" target="_blank" rel="noopener noreferrer">Hugging Face &nearr;</a>
+      </div>
     </div>
   </footer>
 
-  <!-- Interactive Architecture Modal -->
-  <div id="archModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-backdrop" data-close-modal></div>
-    <div class="modal-dialog">
-      <div class="modal-head">
-        <h3 id="modalTitle">System Architecture</h3>
-        <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+  <!-- Fullscreen Keyboard Lightbox -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot lightbox">
+    <div class="lightbox-stage">
+      <img id="lightboxImg" alt="Expanded project screenshot" />
+      <div class="lightbox-bar">
+        <div>
+          <span id="lightboxCounter" style="color:#D4AF6A;margin-right:12px;">1 / 1</span>
+          <span id="lightboxCaption"></span>
+        </div>
+        <div class="lightbox-controls">
+          <button type="button" class="lightbox-btn" id="lightboxPrev" aria-label="Previous image">&larr; Prev</button>
+          <button type="button" class="lightbox-btn" id="lightboxNext" aria-label="Next image">Next &rarr;</button>
+          <button type="button" class="lightbox-btn" id="lightboxClose" aria-label="Close lightbox">Esc · Close</button>
+        </div>
       </div>
-      <div id="modalBody" class="modal-body"></div>
     </div>
   </div>
 
-  <script src="./script.js"></script>
+  <!-- Ctrl+K Editorial Command Palette -->
+  <div id="cmdPalette" class="palette" hidden role="dialog" aria-modal="true" aria-label="Command palette">
+    <div class="palette-backdrop" data-close-palette></div>
+    <div class="palette-dialog">
+      <div class="palette-input-wrap">
+        <span style="font-family:var(--font-mono);font-size:12px;color:var(--accent);">&gt;_</span>
+        <input id="cmdInput" class="palette-input" type="text" placeholder="Search projects, sections, or actions..." autocomplete="off" />
+        <button type="button" class="icon-btn" data-close-palette aria-label="Close command palette">Esc</button>
+      </div>
+      <div id="cmdList" class="palette-list" role="listbox"></div>
+      <div class="palette-foot">
+        <span>&uarr;&darr; navigate &nbsp;&middot;&nbsp; &crarr; open &nbsp;&middot;&nbsp; esc close</span>
+        <span>AKP · Quick Index</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden role="status" aria-live="polite"></div>
+
+  <script src="./js/projects-data.js"></script>
+  <script src="./js/command-palette.js"></script>
+  <script src="./js/app.js"></script>
 </body>
 </html>

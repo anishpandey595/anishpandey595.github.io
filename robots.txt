@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anish.askjimmy.me/sitemap.xml
